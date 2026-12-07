@@ -3,7 +3,7 @@
 What every Pitwall Picks repository shares.
 GitHub reads this repository for the Organization's defaults, which is why it is public and holds nothing private.
 
-- `ISSUE_TEMPLATE/` — the Bug, Feature and Decision templates,
+- `.github/ISSUE_TEMPLATE/` — the Bug, Feature and Decision templates,
   used by every repository in the Organization that has no templates of its own.
 - [`profile/README.md`](profile/README.md) — the Organization's public page.
 
